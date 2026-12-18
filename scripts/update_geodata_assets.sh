@@ -517,6 +517,20 @@ normalize_ip_plain() {
 	}'
 }
 
+resolve_local_path() {
+	path="$1"
+	case "${path}" in
+	rules_ng/*)
+		mapped="${REPO_ROOT}/fancyss_rules_ng/${path#rules_ng/}"
+		if [ -f "${mapped}" ]; then
+			printf '%s\n' "${mapped}"
+			return 0
+		fi
+		;;
+	esac
+	printf '%s\n' "${REPO_ROOT}/${path}"
+}
+
 emit_source() {
 	family="$1"
 	source_json="$2"
@@ -539,12 +553,14 @@ emit_source() {
 		;;
 	site:local_gzip_domain_suffix)
 		path=$(printf '%s' "$source_json" | jq -r '.path')
-		gzip -dc "${REPO_ROOT}/${path}" > "${TMP_DIR}/source.raw" || return 1
+		file="$(resolve_local_path "$path")"
+		gzip -dc "${file}" > "${TMP_DIR}/source.raw" || return 1
 		normalize_site_plain_suffix < "${TMP_DIR}/source.raw"
 		;;
 	site:local_plain_domain_suffix)
 		path=$(printf '%s' "$source_json" | jq -r '.path')
-		normalize_site_plain_suffix < "${REPO_ROOT}/${path}"
+		file="$(resolve_local_path "$path")"
+		normalize_site_plain_suffix < "${file}"
 		;;
 	ip:remote_666os_ip|ip:remote_plain_cidr)
 		url=$(printf '%s' "$source_json" | jq -r '.url')
@@ -553,7 +569,8 @@ emit_source() {
 		;;
 	ip:local_plain_cidr)
 		path=$(printf '%s' "$source_json" | jq -r '.path')
-		normalize_ip_plain < "${REPO_ROOT}/${path}"
+		file="$(resolve_local_path "$path")"
+		normalize_ip_plain < "${file}"
 		;;
 	*)
 		echo "unsupported source type: ${family}:${type}" >&2

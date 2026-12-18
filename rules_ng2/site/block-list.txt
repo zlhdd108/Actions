@@ -317,7 +317,6 @@ domain:d101mw99xq.adobestats.io
 domain:d2ke1291mx.adobestats.io
 domain:d6zco8is6l.adobestats.io
 domain:d8hof9a6gg.adobestats.io
-domain:dcs.adobedc.net
 domain:dfnm3epsb7.adobestats.io
 domain:dfwv44wffr.adobestats.io
 domain:dobw5hakm0.adobestats.io
@@ -589,7 +588,6 @@ domain:practivate.adobe.ipp
 domain:practivate.adobe.newoa
 domain:practivate.adobe.ntp
 domain:prod-rel-ffc-ccm.oobesaas.adobe.com
-domain:prod.adobeccstatic.com
 domain:prod.adobegenuine.com
 domain:psc20x5pmv.adobestats.io
 domain:pv218qmzox6.prod.cloud.adobe.io
@@ -662,7 +660,6 @@ domain:ssrtnxk6uq6x.sf7e3.adobestats.io
 domain:sstats.adobe.com
 domain:stls.adobe.com-cn.edgesuite.net
 domain:stls.adobe.com-cn.edgesuite.net.globalredir.akadns.net
-domain:streaming-ingest-prod-flex.ethos12-prod-va7.ethos.adobe.net
 domain:svcgy434g6.adobestats.io
 domain:swxs9c0fpt.adobestats.io
 domain:sz2edaz2s9.adobestats.io
@@ -834,7 +831,6 @@ domain:wwis-dubc1-vip96.adobe.com
 domain:wwis-dubc1-vip97.adobe.com
 domain:wwis-dubc1-vip98.adobe.com
 domain:wwis-dubc1-vip99.adobe.com
-domain:www.adobe.com
 domain:www.adobeereg.com
 domain:www.wip.adobe.com
 domain:www.wip1.adobe.com
@@ -892,7 +888,6 @@ domain:zfzx6hae4g.adobestats.io
 domain:zglaizubbj.adobestats.io
 domain:zmg3v61bbr.adobestats.io
 domain:zn0o46rt48.adobestats.io
-domain:zn3n5vyia1vy8b4ly-adobe.siteintercept.qualtrics.com
 domain:zooyvml70k.adobestats.io
 domain:zqr7f445uc.adobestats.io
 domain:zr60t8ia88.adobestats.io

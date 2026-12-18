@@ -1,11 +1,11 @@
 {
-  "generated_at": 1797539824,
+  "generated_at": 1797572663,
   "date": "2026-12-18",
   "source": "geotool",
   "dat": {
     "geosite.dat": {
-      "md5": "ced390dbd21e3347421db075573cb2be",
-      "size": 2811035
+      "md5": "f48969cf04b9b61f2b865256764bbf89",
+      "size": 2811111
     },
     "geoip.dat": {
       "md5": "2e391427aa1e517eb4a02eff0c426875",
@@ -14,7 +14,7 @@
   },
   "site": {
     "ai": {
-      "total": 242
+      "total": 244
     },
     "apple": {
       "total": 1671
@@ -32,7 +32,7 @@
       "total": 53
     },
     "block-list": {
-      "total": 903
+      "total": 898
     },
     "bybit": {
       "total": 22
@@ -47,7 +47,7 @@
       "total": 76
     },
     "cn": {
-      "total": 108100
+      "total": 108107
     },
     "connectivity-check": {
       "total": 28
@@ -71,7 +71,7 @@
       "total": 58
     },
     "gfw": {
-      "total": 6715
+      "total": 6714
     },
     "github": {
       "total": 66
@@ -86,7 +86,7 @@
       "total": 65
     },
     "media": {
-      "total": 1275
+      "total": 1277
     },
     "microsoft": {
       "total": 761
@@ -98,7 +98,7 @@
       "total": 24
     },
     "networktest": {
-      "total": 1960
+      "total": 1961
     },
     "openai": {
       "total": 28
@@ -113,7 +113,7 @@
       "total": 132
     },
     "proxy": {
-      "total": 25898
+      "total": 25901
     },
     "pubg": {
       "total": 15
@@ -190,9 +190,9 @@
         "ai"
       ],
       "ip_assets": [],
-      "site_count": 242,
+      "site_count": 244,
       "ip_count": 0,
-      "total": 242
+      "total": 244
     },
     "openai": {
       "site_assets": [
@@ -286,9 +286,9 @@
         "media"
       ],
       "ip_assets": [],
-      "site_count": 1275,
+      "site_count": 1277,
       "ip_count": 0,
-      "total": 1275
+      "total": 1277
     },
     "youtube": {
       "site_assets": [
@@ -405,9 +405,9 @@
         "networktest"
       ],
       "ip_assets": [],
-      "site_count": 1960,
+      "site_count": 1961,
       "ip_count": 0,
-      "total": 1960
+      "total": 1961
     },
     "connectivity-check": {
       "site_assets": [
@@ -536,27 +536,27 @@
         "cn",
         "private"
       ],
-      "site_count": 108100,
+      "site_count": 108107,
       "ip_count": 5451,
-      "total": 113551
+      "total": 113558
     },
     "proxy": {
       "site_assets": [
         "proxy"
       ],
       "ip_assets": [],
-      "site_count": 25898,
+      "site_count": 25901,
       "ip_count": 0,
-      "total": 25898
+      "total": 25901
     },
     "gfw": {
       "site_assets": [
         "gfw"
       ],
       "ip_assets": [],
-      "site_count": 6715,
+      "site_count": 6714,
       "ip_count": 0,
-      "total": 6715
+      "total": 6714
     }
   }
 }

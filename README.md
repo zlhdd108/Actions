@@ -7,6 +7,7 @@
 
 ## 更新与兼容性
 
+- 2026/12/18：支持 3.6.1+ 及以上版本。
 - 2026/01/29：支持 3.3.9 及以上版本。
 - 2022/09/24：支持 [3.0](https://github.com/hq450/fancyss)；旧版本规则仍在旧分支保留更新（见 https://github.com/zlhdd108/Actions/tree/master ）。
 
@@ -36,6 +37,7 @@ jsDelivr 可能存在最长 24 小时缓存，因此规则更新会有延迟。
 
 ## 版本选择
 
+- FancySS 3.6.1+ 之后：将以上命令中的 `fancyss_rules_ng` 改为 `rules_ng2`。
 - FancySS 3.3.9 之前：将以上命令中的 `fancyss_rules_ng` 改为 `fancyss_rules`。
 - x86 / 非 koolshare 路径：请自行找到对应的更新规则脚本位置，并替换其中的 `URL_MAIN`。
 

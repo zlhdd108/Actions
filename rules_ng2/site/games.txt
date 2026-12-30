@@ -635,6 +635,7 @@ domain:starcraft.com
 domain:starcraft2.com
 domain:starfox.com
 domain:stargazer-games.com
+domain:starrails.com
 domain:starwarsbattlefront.com
 domain:starwarsbattlefront2.com
 domain:starwarsfallenorder.com

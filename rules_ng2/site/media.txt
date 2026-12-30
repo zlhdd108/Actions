@@ -787,6 +787,8 @@ domain:starwarsgalacticstarcruiser.com
 domain:starwarskids.com
 domain:streamingdisney.net
 domain:subscene.com
+domain:suno.ai
+domain:suno.com
 domain:syosetu.com
 domain:teinon.net
 domain:tgdaily.co.kr

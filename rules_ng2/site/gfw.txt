@@ -48,7 +48,6 @@ domain:2021hkcharter.com
 domain:2047.name
 domain:2047.one
 domain:2049bbs.xyz
-domain:21andy.com
 domain:21join.com
 domain:21pron.com
 domain:21sextury.com
@@ -3160,7 +3159,6 @@ domain:ipicture.ru
 domain:ipify.org
 domain:ipjetable.net
 domain:ipobar.com
-domain:ipoock.com
 domain:iportal.me
 domain:ippotv.com
 domain:ipredator.se
@@ -3190,7 +3188,6 @@ domain:ismprofessional.net
 domain:israbox.com
 domain:issues.chromium.org
 domain:issuu.com
-domain:istef.info
 domain:istiqlalhewer.com
 domain:istockphoto.com
 domain:isuntv.com
@@ -5703,6 +5700,7 @@ domain:tkcs-collins.com
 domain:tl.gd
 domain:tma.co.jp
 domain:tmagazine.com
+domain:tmgm.com
 domain:tmi.me
 domain:tmpp.org
 domain:tn1.shemalez.com
@@ -6189,6 +6187,7 @@ domain:vrmtr.com
 domain:vrporn.com
 domain:vrsmash.com
 domain:vscc.org.tw
+domain:vtmarkets.com
 domain:vtunnel.com
 domain:vultryhw.com
 domain:vyprvpn.com

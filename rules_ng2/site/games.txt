@@ -60,6 +60,7 @@ domain:bluearchive-cn.com
 domain:bluearchive.jp
 domain:bluestacks.com
 domain:blz-contentstack.com
+domain:blzstatic.com
 domain:bohemia.net
 domain:boombeach.com
 domain:bowsersinsidestory.com
